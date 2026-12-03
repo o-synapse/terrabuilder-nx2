@@ -1,0 +1,12 @@
+FROM docker.io/devkitpro/devkita64:20260219
+
+RUN dkp-pacman -Sy --noconfirm devkitA64 && \
+    /opt/devkitpro/devkitA64/bin/aarch64-none-elf-gcc --version | head -n 1
+
+RUN rm -rf /var/lib/apt/lists/* && \
+    apt-get -o Acquire::GzipIndexes=false -o Acquire::CompressionTypes::Order::=gz update && \
+    apt-get install -y --no-install-recommends glslang-tools curl ca-certificates && \
+    rm -rf /var/lib/apt/lists/*
+
+COPY install.sh /tmp/install.sh
+RUN sh /tmp/install.sh && rm /tmp/install.sh
