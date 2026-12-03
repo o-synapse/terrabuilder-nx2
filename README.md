@@ -15,6 +15,9 @@ Do not share the `.nro` you build: it contains the game.
 > Unofficial fan project. Not affiliated with or endorsed by Re-Logic, Nintendo,
 > Valve, or the authors of the projects it builds on.
 
+<img width="1262" height="932" alt="image" src="https://github.com/user-attachments/assets/d913b66d-a976-42f8-896c-9cf815eeb8de" />
+
+
 ## Status
 
 | | |
@@ -196,6 +199,11 @@ Terraria. Saves and settings are kept in `sd:/switch/terraria/`.
   patches check for 1.4.5.8's exact code.
 - Hosting a multiplayer game from the console is not supported (as in
   terrabuilder-nx); joining has not been tested on Switch 2.
+
+## Media
+<img width="1253" height="748" alt="image" src="https://github.com/user-attachments/assets/6b3e357a-984e-4a28-a174-cdfd39db213d" />
+<img width="1261" height="712" alt="image" src="https://github.com/user-attachments/assets/3648c81f-816b-4849-bd52-3e56978a84df" />
+
 
 ## Credits and licenses
 
